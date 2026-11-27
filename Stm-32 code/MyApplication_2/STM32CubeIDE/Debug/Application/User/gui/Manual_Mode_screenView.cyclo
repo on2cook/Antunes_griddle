@@ -1,0 +1,30 @@
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Bitmap.hpp:146:14:touchgfx::BitmapId touchgfx::Bitmap::getId() const	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Screen.hpp:104:18:virtual void touchgfx::Screen::afterTransition()	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Screen.hpp:115:18:virtual void touchgfx::Screen::tearDownScreen()	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Screen.hpp:144:18:virtual void touchgfx::Screen::handleTickEvent()	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Screen.hpp:154:18:virtual void touchgfx::Screen::handleKeyEvent(uint8_t)	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/containers/buttons/AbstractButtonContainer.hpp:51:10:void touchgfx::AbstractButtonContainer::setPressed(bool)	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/widgets/ToggleButton.hpp:58:10:bool touchgfx::ToggleButton::getState() const	1
+../../TouchGFX/gui/include/gui/manual_mode_screen_screen/Manual_Mode_screenView.hpp:11:13:Manual_Mode_screenView::~Manual_Mode_screenView()	1
+../../TouchGFX/gui/include/gui/manual_mode_screen_screen/Manual_Mode_screenView.hpp:11:13:virtual Manual_Mode_screenView::~Manual_Mode_screenView()	1
+C:/TouchGFXProjects/MyApplication_2/TouchGFX/gui/src/manual_mode_screen_screen/Manual_Mode_screenView.cpp:20:1:Manual_Mode_screenView::Manual_Mode_screenView()	1
+C:/TouchGFXProjects/MyApplication_2/TouchGFX/gui/src/manual_mode_screen_screen/Manual_Mode_screenView.cpp:24:6:virtual void Manual_Mode_screenView::setupScreen()	1
+C:/TouchGFXProjects/MyApplication_2/TouchGFX/gui/src/manual_mode_screen_screen/Manual_Mode_screenView.cpp:78:6:virtual void Manual_Mode_screenView::tearDownScreen()	1
+C:/TouchGFXProjects/MyApplication_2/TouchGFX/gui/src/manual_mode_screen_screen/Manual_Mode_screenView.cpp:90:6:virtual void Manual_Mode_screenView::handleTickEvent()	29
+C:/TouchGFXProjects/MyApplication_2/TouchGFX/gui/src/manual_mode_screen_screen/Manual_Mode_screenView.cpp:249:6:void Manual_Mode_screenView::updateInductionLevel()	1
+C:/TouchGFXProjects/MyApplication_2/TouchGFX/gui/src/manual_mode_screen_screen/Manual_Mode_screenView.cpp:260:6:void Manual_Mode_screenView::updateInductionTimer()	1
+C:/TouchGFXProjects/MyApplication_2/TouchGFX/gui/src/manual_mode_screen_screen/Manual_Mode_screenView.cpp:275:6:void Manual_Mode_screenView::updateMicrowaveTimer()	1
+C:/TouchGFXProjects/MyApplication_2/TouchGFX/gui/src/manual_mode_screen_screen/Manual_Mode_screenView.cpp:290:6:void Manual_Mode_screenView::updatePumpValue()	1
+C:/TouchGFXProjects/MyApplication_2/TouchGFX/gui/src/manual_mode_screen_screen/Manual_Mode_screenView.cpp:307:6:virtual void Manual_Mode_screenView::increaseLevel()	2
+C:/TouchGFXProjects/MyApplication_2/TouchGFX/gui/src/manual_mode_screen_screen/Manual_Mode_screenView.cpp:318:6:virtual void Manual_Mode_screenView::decreaseLevel()	2
+C:/TouchGFXProjects/MyApplication_2/TouchGFX/gui/src/manual_mode_screen_screen/Manual_Mode_screenView.cpp:335:6:virtual void Manual_Mode_screenView::inductiontimer_increase()	2
+C:/TouchGFXProjects/MyApplication_2/TouchGFX/gui/src/manual_mode_screen_screen/Manual_Mode_screenView.cpp:346:6:virtual void Manual_Mode_screenView::inductiontimer_decrease()	3
+C:/TouchGFXProjects/MyApplication_2/TouchGFX/gui/src/manual_mode_screen_screen/Manual_Mode_screenView.cpp:371:6:virtual void Manual_Mode_screenView::Microwavetimer_increase()	2
+C:/TouchGFXProjects/MyApplication_2/TouchGFX/gui/src/manual_mode_screen_screen/Manual_Mode_screenView.cpp:382:6:virtual void Manual_Mode_screenView::Microwavetimer_decrease()	3
+C:/TouchGFXProjects/MyApplication_2/TouchGFX/gui/src/manual_mode_screen_screen/Manual_Mode_screenView.cpp:407:6:virtual void Manual_Mode_screenView::increasepump()	3
+C:/TouchGFXProjects/MyApplication_2/TouchGFX/gui/src/manual_mode_screen_screen/Manual_Mode_screenView.cpp:424:6:virtual void Manual_Mode_screenView::decreasepump()	3
+C:/TouchGFXProjects/MyApplication_2/TouchGFX/gui/src/manual_mode_screen_screen/Manual_Mode_screenView.cpp:441:6:virtual void Manual_Mode_screenView::spraybutton()	2
+C:/TouchGFXProjects/MyApplication_2/TouchGFX/gui/src/manual_mode_screen_screen/Manual_Mode_screenView.cpp:461:6:virtual void Manual_Mode_screenView::manualmodebutton()	2
+C:/TouchGFXProjects/MyApplication_2/TouchGFX/gui/src/manual_mode_screen_screen/Manual_Mode_screenView.cpp:529:6:virtual void Manual_Mode_screenView::resetvalues()	1
+C:/TouchGFXProjects/MyApplication_2/TouchGFX/gui/src/manual_mode_screen_screen/Manual_Mode_screenView.cpp:592:6:void Manual_Mode_screenView::sendUartCommand(const char*)	1
+C:/TouchGFXProjects/MyApplication_2/TouchGFX/gui/src/manual_mode_screen_screen/Manual_Mode_screenView.cpp:603:6:void Manual_Mode_screenView::sendUartValue(const char*, int)	1

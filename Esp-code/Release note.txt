@@ -1,0 +1,49 @@
+Date :2026-01-29
+
+Version :V9-9.9.4
+
+Change log :-
+
+1) New Addition of magnetron and transformer ntc 
+
+2) Sd card logs on phone 
+
+3) Auto resume of the recipes 
+
+4) RTC enabled 
+
+5) Ingredients change instead of press to rotate 
+
+6) Transformer threshold logic added 
+
+7) Ambient sensor calibaration according to the new production batch
+
+8) Test mode for quality Test added 
+
+9) FTP delete recipe issue resolved 
+
+10) Delete Logs feature added 
+
+11) Recipe name issue solved 
+
+12) Logs updated for the server 
+
+13) Stirrer icon under the recipe issue resolved
+
+14) Double Log printing issue solved  
+
+15) Ota update over wifi feature added 
+
+16) The device is now operating within a voltage range of 180 V to 250 V
+
+17) Stack overflow issue resolved under recipe function
+
+18) Read log issues fixed 
+
+19) Induction power reduction at voltage range and automatic time increase feature added
+
+20) Pump at lower values with fixed ml feature added 
+
+21) Pump Staggering feature added
+
+22) Sd card not working issue resolved by smart switching to the spiffs

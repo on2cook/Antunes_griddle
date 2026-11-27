@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextDatabase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="texts.xsd" Version="4.26.1">
+  <Languages>
+    <Language Id="GB" />
+  </Languages>
+  <Texts>
+    <TextGroup Id="Group1" />
+    <TextGroup Id="Unsorted">
+      <Text Id="__SingleUse_AKK2" Alignment="Left" TypographyId="Typography3">
+        <Translation Language="GB">0123456789:</Translation>
+      </Text>
+      <Text Id="__SingleUse_9ZYJ" Alignment="Left" TypographyId="Typography2">
+        <Translation Language="GB">00:30</Translation>
+      </Text>
+      <Text Id="__SingleUse_AE6C" Alignment="Left" TypographyId="Typography2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_RD9L" Alignment="Left" TypographyId="Typography2">
+        <Translation Language="GB">00:00</Translation>
+      </Text>
+      <Text Id="__SingleUse_SC65" Alignment="Left" TypographyId="Typography2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_U2G6" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">00:30</Translation>
+      </Text>
+      <Text Id="__SingleUse_OP4Q" Alignment="Center" TypographyId="Typography3">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_MZDR" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">EGGS</Translation>
+      </Text>
+      <Text Id="__SingleUse_0HQ9" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_KTIZ" Alignment="Left" TypographyId="Typography2">
+        <Translation Language="GB">0123456789:ml</Translation>
+      </Text>
+      <Text Id="__SingleUse_NJKB" Alignment="Left" TypographyId="Typography1">
+        <Translation Language="GB">0123456789:ml</Translation>
+      </Text>
+      <Text Id="pumpbuffer" Alignment="Left" TypographyId="Typography1">
+        <Translation Language="GB">55ml</Translation>
+      </Text>
+      <Text Id="__SingleUse_S20I" Alignment="Center" TypographyId="Typography2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_LDRJ" Alignment="Center" TypographyId="Typography1">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="MicrowavetimerBuffer" Alignment="Left" TypographyId="Typography1">
+        <Translation Language="GB">00:00</Translation>
+      </Text>
+      <Text Id="__SingleUse_7O05" Alignment="Center" TypographyId="Typography1">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_171I" Alignment="Left" TypographyId="Typography1">
+        <Translation Language="GB">10</Translation>
+      </Text>
+      <Text Id="__SingleUse_ZK2B" Alignment="Center" TypographyId="Typography1">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+    </TextGroup>
+  </Texts>
+  <Typographies>
+    <Typography Id="Default" Font="OpenSans-Bold.ttf" Size="32" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="Large" Font="verdana.ttf" Size="40" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="Small" Font="verdana.ttf" Size="10" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="Typography1" Font="OpenSans-Bold.ttf" Size="49" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="Typography2" Font="OpenSans-Bold.ttf" Size="39" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="Typography3" Font="OpenSans-Bold.ttf" Size="129" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+  </Typographies>
+</TextDatabase>

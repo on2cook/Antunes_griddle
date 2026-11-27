@@ -1,0 +1,13 @@
+{
+    "files.associations": {
+        "array": "cpp",
+        "string": "cpp",
+        "string_view": "cpp",
+        "new_encoder.h": "c",
+        "uart.h": "c",
+        "*.tcc": "cpp",
+        "thread": "cpp"
+    },
+    "cmake.sourceDirectory": "/Users/user/Documents/On2Cook Projects/On2cook_production_latest/On2Cook/lib/Adafruit_GFX_Library",
+    "idf.flashType": "DFU"
+}

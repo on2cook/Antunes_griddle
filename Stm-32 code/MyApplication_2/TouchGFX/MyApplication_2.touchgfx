@@ -1,0 +1,1248 @@
+{
+  "Application": {
+    "Screens": [
+      {
+        "Name": "Home_screen",
+        "Components": [
+          {
+            "Type": "ScalableImage",
+            "Name": "landing_image",
+            "Width": 800,
+            "Height": 480,
+            "Filename": "Home_screen_griddle.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "manual_mode_button",
+            "X": 73,
+            "Y": 161,
+            "Width": 308,
+            "Height": 241,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 308,
+                "Height": 241,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "Recipe_mode_button",
+            "X": 420,
+            "Y": 161,
+            "Width": 308,
+            "Height": 241,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 308,
+                "Height": 241,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "manual_mode_button"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Manual_Mode_screen"
+            }
+          },
+          {
+            "InteractionName": "Interaction2",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Recipe_mode_button"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Recipe_mode_screen"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Manual_Mode_screen",
+        "Components": [
+          {
+            "Type": "ScalableImage",
+            "Name": "Manual_Mode_screen",
+            "Width": 800,
+            "Height": 480,
+            "Filename": "Manual_mode_screen.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Induction_power",
+            "X": 163,
+            "Y": 122,
+            "Width": 56,
+            "Height": 49,
+            "TextId": "__SingleUse_ZK2B",
+            "TextRotation": "0",
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_171I",
+              "UseBuffer": true,
+              "BufferSize": 3
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Sprayml",
+            "X": 462,
+            "Y": 306,
+            "Width": 94,
+            "Height": 39,
+            "TextId": "__SingleUse_S20I",
+            "TextRotation": "0",
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "pumpbuffer",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Induction_timer",
+            "X": 133,
+            "Y": 286,
+            "Width": 126,
+            "Height": 49,
+            "TextId": "__SingleUse_7O05",
+            "TextRotation": "0",
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "MicrowavetimerBuffer",
+              "UseBuffer": true,
+              "BufferSize": 6
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Microwave_timer",
+            "X": 517,
+            "Y": 122,
+            "Width": 126,
+            "Height": 49,
+            "TextId": "__SingleUse_LDRJ",
+            "TextRotation": "0",
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "MicrowavetimerBuffer",
+              "UseBuffer": true,
+              "BufferSize": 6
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "Spray_button",
+            "X": 651,
+            "Y": 282,
+            "Width": 121,
+            "Height": 92,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "ImageButtonStyle",
+                "ImageReleased": "Group_7.png",
+                "ImagePressed": "Group_6.png"
+              }
+            ]
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 87,
+            "Y": -66,
+            "Width": 357,
+            "Height": 49,
+            "Visible": false,
+            "TextId": "__SingleUse_NJKB",
+            "TextRotation": "0",
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea2",
+            "X": 56,
+            "Y": -109,
+            "Width": 281,
+            "Height": 39,
+            "Visible": false,
+            "TextId": "__SingleUse_KTIZ",
+            "TextRotation": "0",
+            "AutoSize": true
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "Level_increment",
+            "X": 282,
+            "Y": 128,
+            "Width": 50,
+            "Height": 49,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 50,
+                "Height": 49,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "Level_decrement",
+            "X": 56,
+            "Y": 128,
+            "Width": 50,
+            "Height": 49,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 50,
+                "Height": 49,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "Induction_timer_decrement",
+            "X": 56,
+            "Y": 292,
+            "Width": 50,
+            "Height": 53,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 50,
+                "Height": 53,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "Induction_timer_increment",
+            "X": 282,
+            "Y": 292,
+            "Width": 50,
+            "Height": 47,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 50,
+                "Height": 47,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "Microwave_timer_increment",
+            "X": 665,
+            "Y": 128,
+            "Width": 46,
+            "Height": 49,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 46,
+                "Height": 49,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "Microwave_timer_decrement",
+            "X": 439,
+            "Y": 128,
+            "Width": 50,
+            "Height": 49,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 50,
+                "Height": 49,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "Pump_increment",
+            "X": 587,
+            "Y": 306,
+            "Width": 46,
+            "Height": 49,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 46,
+                "Height": 49,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "Pump_decrement",
+            "X": 384,
+            "Y": 304,
+            "Width": 46,
+            "Height": 49,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 46,
+                "Height": 49,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "Reset_button",
+            "X": 20,
+            "Y": 408,
+            "Width": 343,
+            "Height": 52,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 343,
+                "Height": 52,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "Induction_on_off_button",
+            "X": 240,
+            "Y": 54,
+            "Width": 92,
+            "Height": 36,
+            "Pressed": "Group_4.png",
+            "Released": "Group_5.png"
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "Microwave_on_off_button",
+            "X": 651,
+            "Y": 54,
+            "Width": 92,
+            "Height": 36,
+            "Pressed": "Group_4.png",
+            "Released": "Group_5.png"
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "Manualmode_on_off_button",
+            "X": 651,
+            "Y": 9,
+            "Width": 92,
+            "Height": 36,
+            "Pressed": "Group_4.png",
+            "Released": "Group_5.png"
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "Back_button",
+            "Width": 56,
+            "Height": 54,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 56,
+                "Height": 54,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Back_interaction",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Back_button"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Home_screen"
+            }
+          },
+          {
+            "InteractionName": "increment_level",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Level_increment"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "increaseLevel"
+            }
+          },
+          {
+            "InteractionName": "decrement_level",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Level_decrement"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "decreaseLevel"
+            }
+          },
+          {
+            "InteractionName": "Increment_timer_induction",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Induction_timer_increment"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "inductiontimer_increase"
+            }
+          },
+          {
+            "InteractionName": "Decrement_timer_induction",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Induction_timer_decrement"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "inductiontimer_decrease"
+            }
+          },
+          {
+            "InteractionName": "Decrement_timer_microwave",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Microwave_timer_decrement"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "Microwavetimer_decrease"
+            }
+          },
+          {
+            "InteractionName": "Increment_timer_microwave",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Microwave_timer_increment"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "Microwavetimer_increase"
+            }
+          },
+          {
+            "InteractionName": "Increment_pump",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Pump_increment"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "increasepump"
+            }
+          },
+          {
+            "InteractionName": "Decrement_pump",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Pump_decrement"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "decreasepump"
+            }
+          },
+          {
+            "InteractionName": "Reset_time",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Reset_button"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "resetvalues"
+            }
+          },
+          {
+            "InteractionName": "Spray_button",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Spray_button"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "spraybutton"
+            }
+          },
+          {
+            "InteractionName": "Manual_mode_button",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Manualmode_on_off_button"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "manualmodebutton"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Recipe_mode_screen",
+        "Components": [
+          {
+            "Type": "ScalableImage",
+            "Name": "Recipe_screen",
+            "Width": 800,
+            "Height": 480,
+            "Filename": "Recipe_mode_screen.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "Back_button",
+            "Width": 72,
+            "Height": 66,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 72,
+                "Height": 66,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "Home_screen_button",
+            "X": 727,
+            "Width": 73,
+            "Height": 66,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 73,
+                "Height": 66,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "Egg_recipe_button",
+            "X": 11,
+            "Y": 99,
+            "Width": 251,
+            "Height": 132,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 251,
+                "Height": 132,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Back_button_interaction",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Back_button"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Home_screen"
+            }
+          },
+          {
+            "InteractionName": "home_button_interaction",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Home_screen_button"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Home_screen"
+            }
+          },
+          {
+            "InteractionName": "Egg",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Egg_recipe_button"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Recipe_running_screen"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Recipe_running_screen",
+        "Components": [
+          {
+            "Type": "ScalableImage",
+            "Name": "Recipe_running_screen",
+            "Width": 800,
+            "Height": 480,
+            "Filename": "Frame_15.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Recipe_name",
+            "X": 359,
+            "Y": 67,
+            "Width": 82,
+            "Height": 32,
+            "TextId": "__SingleUse_0HQ9",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 167,
+              "Green": 166,
+              "Blue": 166
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_MZDR",
+              "UseBuffer": true,
+              "BufferSize": 30
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Recipe_timer",
+            "X": 234,
+            "Y": 93,
+            "Width": 333,
+            "Height": 131,
+            "TextId": "__SingleUse_OP4Q",
+            "TextRotation": "0",
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_U2G6",
+              "UseBuffer": true,
+              "BufferSize": 6
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "play_stop_button",
+            "X": 149,
+            "Y": 250,
+            "Width": 244,
+            "Height": 126,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "ImageButtonStyle",
+                "ImageReleased": "Group 9.png",
+                "ImagePressed": "Group 11.png"
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "Pause_button",
+            "X": 405,
+            "Y": 250,
+            "Width": 244,
+            "Height": 126,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "ImageButtonStyle",
+                "ImageReleased": "Group 8.png",
+                "ImagePressed": "Group 10.png"
+              }
+            ]
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Current_time",
+            "X": 19,
+            "Y": 434,
+            "Width": 99,
+            "Height": 39,
+            "TextId": "__SingleUse_SC65",
+            "TextRotation": "0",
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_RD9L",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "End_time",
+            "X": 676,
+            "Y": 434,
+            "Width": 99,
+            "Height": 39,
+            "TextId": "__SingleUse_AE6C",
+            "TextRotation": "0",
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_9ZYJ",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "Home_screen_button",
+            "X": 731,
+            "Width": 69,
+            "Height": 61,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 69,
+                "Height": 61,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "Back_button",
+            "Width": 61,
+            "Height": 55,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 61,
+                "Height": 55,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 61,
+            "Y": -148,
+            "Width": 777,
+            "Height": 131,
+            "Visible": false,
+            "TextId": "__SingleUse_AKK2",
+            "TextRotation": "0",
+            "AutoSize": true
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "home_button_interaction",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Home_screen_button"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Home_screen"
+            }
+          },
+          {
+            "InteractionName": "Back_button_interaction",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Back_button"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Recipe_mode_screen"
+            }
+          },
+          {
+            "InteractionName": "play_stop",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "play_stop_button"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "playbutton"
+            }
+          },
+          {
+            "InteractionName": "pause_button",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Pause_button"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "pausebutton"
+            }
+          }
+        ]
+      }
+    ],
+    "CustomContainerDefinitions": [],
+    "Name": "MyApplication_2",
+    "Resolution": {
+      "Width": 800,
+      "Height": 480
+    },
+    "SelectedColorDepth": 24,
+    "StartupScreenName": "Home_screen",
+    "SelectedStartupLanguage": "GB",
+    "TouchGfxPath": "../Middlewares/ST/touchgfx",
+    "UIPath": ".",
+    "AvailableColorDepths": [
+      24
+    ],
+    "AvailableLCDs": {
+      "24": "LCDGPU2D"
+    },
+    "AvailableSections": [
+      "ExtFlashSection",
+      "IntFlashSection"
+    ],
+    "AvailableResolutions": [
+      {
+        "Width": 800,
+        "Height": 480
+      }
+    ],
+    "PhysicalButtons": [],
+    "GenerateAssetsCommand": "make -f simulator/gcc/Makefile assets -j8",
+    "PostGenerateCommand": "touchgfx update_project --project-file=simulator/msvs/Application.vcxproj",
+    "PostGenerateTargetCommand": "touchgfx update_project",
+    "CompileSimulatorCommand": "make -f simulator/gcc/Makefile -j8",
+    "RunSimulatorCommand": "build\\bin\\simulator.exe",
+    "CompileTargetCommandOverride": "make -f ../gcc/Makefile -j8",
+    "FlashTargetCommandOverride": "make -f ../gcc/Makefile flash",
+    "LandscapeSkinX": 0,
+    "LandscapeSkinY": 0,
+    "PortraitSkinX": 0,
+    "PortraitSkinY": 0,
+    "DisplayOrientation": "Landscape",
+    "Family": "STM32U5",
+    "SubFamily": "STM32U599/5A9",
+    "Toolchain": "STM32CubeIDE",
+    "Platform": "m33",
+    "ProjectFile": "../Riverdi_50STM32U5A9.ioc",
+    "OptionalComponentsRoot": "../Middlewares/ST/touchgfx_components",
+    "OptionalComponents": [
+      "GPU2D"
+    ],
+    "AdditionalFeatures": []
+  },
+  "Version": "4.26.1",
+  "CreatedBy": "4.26.1"
+}

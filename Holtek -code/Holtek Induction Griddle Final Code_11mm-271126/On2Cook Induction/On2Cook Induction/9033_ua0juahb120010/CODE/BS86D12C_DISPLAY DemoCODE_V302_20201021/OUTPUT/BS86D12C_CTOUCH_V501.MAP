@@ -1,0 +1,528 @@
+
+Linker Version 8.7.7.190806
+Input Object File: C:\Users\zengjin\AppData\Local\Temp\BS86D12C_CTOUCH_V501.OBJ
+Input Object File: e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\MAIN_PROGRAM_V105.OBJ
+Input Object File: e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ
+Input Object File: e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\STARTUP1_L.OBJ
+Input Object File: e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\DISPLAY.OBJ
+Input Object File: e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ
+Input Object File: e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\INIT.OBJ
+Input Object File: e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\UI.OBJ
+
+Input Library File: C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB
+Input Library File: C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\v3_lmrsc.lib
+
+
+     Bank    Start     End      Length     Class    AvgIns    Name
+     00h     0000h     0003h    0004h      CODE               PROGRAM_ENTRY (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\MAIN_PROGRAM_V105.OBJ)
+     00h     0004h     0007h    0004h      CODE               @Interrupt_Extemal_code (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     0008h     0009h    0002h      CODE               TOUCH_INT (C:\Users\zengjin\AppData\Local\Temp\BS86D12C_CTOUCH_V501.OBJ)
+     00h     000bh     000bh    0001h      CODE               CTOUCH_VERSION (C:\Users\zengjin\AppData\Local\Temp\BS86D12C_CTOUCH_V501.OBJ)
+     00h     000ch     000fh    0004h      CODE               TIME_BASE_INT (C:\Users\zengjin\AppData\Local\Temp\BS86D12C_CTOUCH_V501.OBJ)
+     00h     0010h     0012h    0003h      CODE               _UI_Init (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\UI.OBJ)
+     00h     0014h     0017h    0004h      CODE               @timer_ISR_code (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     0018h     001fh    0008h      CODE               @crom (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\DISPLAY.OBJ)
+     00h     0020h     0023h    0004h      CODE               @I2c_ISR_code (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+     00h     0024h     0432h    040fh      CODE               CTOUCH_CODE (C:\Users\zengjin\AppData\Local\Temp\BS86D12C_CTOUCH_V501.OBJ)
+     00h     0433h     04abh    0079h      CODE               MAIN_PROGRAM (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\MAIN_PROGRAM_V105.OBJ)
+     00h     04ach     04b5h    000ah      CODE               @ROMDATA_BASE (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     04b6h     04bfh    000ah      CODE               @crom (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     04c0h     04c4h    0005h      CODE               _Interrupt_Extemal (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     04c5h     04ceh    000ah      CODE               _clear_mode (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     04cfh     04f2h    0024h      CODE               _USER_PROGRAM_INITIAL (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     04f3h     0662h    0170h      CODE               _Key_Service (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     0663h     0729h    00c7h      CODE               _Error_Code_Service (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     072ah     088fh    0166h      CODE               _Display_Service (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     0890h     08e5h    0056h      CODE               _Cooker_menu (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     08e6h     090dh    0028h      CODE               _USER_PROGRAM (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     090eh     0956h    0049h      CODE               _timer_ISR (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     0957h     0990h    003ah      CODE               _display_num (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\DISPLAY.OBJ)
+     00h     0991h     099dh    000dh      CODE               _clear_led (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\DISPLAY.OBJ)
+     00h     099eh     09aah    000dh      CODE               _all_led (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\DISPLAY.OBJ)
+     00h     09abh     0a6bh    00c1h      CODE               _display (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\DISPLAY.OBJ)
+     00h     0a6ch     0a78h    000dh      CODE               _I2C_Init (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+     00h     0a79h     0a89h    0011h      CODE               _I2cTimeOUT (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+     00h     0a8ah     0b35h    00ach      CODE               _I2c_ISR (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+     00h     0b36h     0b4bh    0016h      CODE               _IOinit (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\INIT.OBJ)
+     00h     0b4ch     0b55h    000ah      CODE               _timerinit (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\INIT.OBJ)
+     00h     0b56h     0b63h    000eh      CODE               _builtin_holtek_delay_isr00 (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0b64h     0b76h    0013h      CODE               _builtin_holtek_mulhi3_isr00 (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0b77h     0b86h    0010h      CODE               _CROM2PROM (CROM2PROM)
+     00h     0b87h     0b9fh    0019h      CODE               _builtin_holtek_divmodqi4_isr14 (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0080h     00a4h    0025h      DATA     0.4864    CTOUCH_DATA0 (C:\Users\zengjin\AppData\Local\Temp\BS86D12C_CTOUCH_V501.OBJ)
+     00h     00a5h     00a6h    0002h      DATA     3         MAIN_DATA (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\MAIN_PROGRAM_V105.OBJ)
+     00h     00a7h     00ach    0006h      DATA     30        @BITDATASEC (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00adh     00adh    0001h      DATA     55        @data_ra (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     00aeh     00aeh    0001h      DATA     17        @data_rb (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     00afh     00afh    0001h      DATA     17        @data_rc (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     00b0h     00b0h    0001h      DATA     4         @data_rd (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     00b1h     00b1h    0001h      DATA     2         @data_re (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     00b2h     00b2h    0001h      DATA     2         @data_r104 (isr:ra~rh)
+     00h     00b3h     00b3h    0001h      DATA     2         @data_r204 (isr:ra~rh)
+     00h     00b4h     00b4h    0001h      DATA     2         @data_r114 (isr:ra~rh)
+     00h     00b5h     00b5h    0001h      DATA     2         @data_r214 (isr:ra~rh)
+     00h     00b6h     00b6h    0001h      DATA     4         @data_ra14 (isr:ra~rh)
+     00h     00b7h     00b7h    0001h      DATA     2         @data_r120 (isr:ra~rh)
+     00h     00b8h     00b8h    0001h      DATA     2         @data_r220 (isr:ra~rh)
+     00h     00b9h     00b9h    0001h      DATA     13        @data_ra20 (isr:ra~rh)
+     00h     00bah     00bah    0001h      DATA     17        @data_rb20 (isr:ra~rh)
+     00h     00bbh     00bbh    0001h      DATA     3         @data_rc20 (isr:ra~rh)
+     00h     00bch     00bch    0001h      DATA     4         @data_rd20 (isr:ra~rh)
+     00h     00cch     00cch    0001h      DATA     21        @HCCINIT_dingshi_Cnt (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00cdh     00cdh    0001h      DATA     11        @HCCINIT_u8_Key_Mode (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00ceh     00ceh    0001h      DATA     8         @HCCINIT_chao_caiStep (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00cfh     00cfh    0001h      DATA     8         @HCCINIT_iic_Rx_Step (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+     00h     00d0h     00d0h    0001h      DATA     5         @HCCINIT_Power_backup (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00d1h     00d1h    0001h      DATA     5         @HCCINIT_Check_Sum (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+     00h     00d2h     00d2h    0001h      DATA     4         @HCCINIT_temperatureStep (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00d3h     00d3h    0001h      DATA     4         @HCCINIT_iic_Tx_Step (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+     00h     00d4h     00d4h    0001h      DATA     3         @HCCINIT_u8_I2cError_Cnt (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+     00h     00d5h     00d5h    0001h      DATA     2         @HCCINIT_DiscretePower_Flag (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00d6h     00d6h    0001h      DATA     1         @HCCINIT_DiscretePower_Cnt (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00d7h     00d7h    0001h      DATA     0         @HCCINIT_u8_Commend (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+     00h     00d8h     00d8h    0001h      DATA     0         @HCCINIT_u8_PowerStep_buf (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+     00h     00d9h     00d9h    0001h      DATA     33        @HCCINIT0_ControlSet_App (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+     00h     00dah     00dah    0001h      DATA     27        @HCCINIT0_Power_Buffer (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00dbh     00deh    0004h      DATA     21.5      @HCCINIT0_xms (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\DISPLAY.OBJ)
+     00h     00dfh     00dfh    0001h      DATA     16        @HCCINIT0_PowerStep (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+     00h     00e0h     00e0h    0001h      DATA     11        @HCCINIT0_temperature_Buffer (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00e1h     00e1h    0001h      DATA     9         @HCCINIT0_IH_Status_App (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+     00h     00e2h     00e2h    0001h      DATA     8         @HCCINIT0_count1min (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00e3h     00e3h    0001h      DATA     8         @HCCINIT0_Display_cnt (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\DISPLAY.OBJ)
+     00h     00e4h     00e4h    0001h      DATA     5         @HCCINIT0_count100ms (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00e5h     00e6h    0002h      DATA     4         @HCCINIT0_key_val (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00e7h     00e7h    0001h      DATA     3         @HCCINIT0_key_mode_buff (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00e8h     00e8h    0001h      DATA     3         @HCCINIT0_error_power_off_cnt (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00e9h     00eah    0002h      DATA     3         @HCCINIT0_key_buf (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00ebh     00ebh    0001h      DATA     3         @HCCINIT0_count2ms (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00ech     00ech    0001h      DATA     3         @HCCINIT0_u8_ModeSet (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+     00h     00edh     00edh    0001h      DATA     2         @HCCINIT0_temperature_backup (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00eeh     00eeh    0001h      DATA     2         @HCCINIT0_count20ms (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00efh     00f2h    0004h      DATA     2         @HCCINIT0_IIC_read_data (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+     00h     00f3h     00f3h    0001h      DATA     1         @HCCINIT0_ADPAD (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+     00h     00f4h     00f4h    0001h      DATA     1         @HCCINIT0_ADIGBT (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+     00h     00f5h     00f5h    0001h      DATA     0         @HCCINIT0_ADVOL (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+     00h     00f6h     00f6h    0001h      DATA     0         @HCCINIT0_ADCUR (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+     00h     00f7h     00f7h    0001h      DATA     0         @HCCINIT0_ADPRESSURE (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+     00h     00f8h     00f8h    0001h      DATA     0         @HCCINIT0_ADLID (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+     00h     00f9h     00f9h    0001h      DATA     0         @HCCINIT0_u8_CheckSum (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+     00h     00fah     00fah    0001h      DATA     2         @data_r314 (isr:ra~rh)
+     00h     00fbh     00fbh    0001h      DATA     2         @data_r414 (isr:ra~rh)
+     00h     00fch     00fch    0001h      DATA     2         @data_r514 (isr:ra~rh)
+     00h     00fdh     00fdh    0001h      DATA     2         @data_r614 (isr:ra~rh)
+     01h     0080h     00d3h    0054h      DATA     0         CTOUCH_DATA1 (C:\Users\zengjin\AppData\Local\Temp\BS86D12C_CTOUCH_V501.OBJ)
+     02h     0080h     00dfh    0060h      DATA     0         CTOUCH_DATA2 (C:\Users\zengjin\AppData\Local\Temp\BS86D12C_CTOUCH_V501.OBJ)
+
+     Local Sections
+
+     Bank    Start     End      Length     Class    AvgIns    Name
+     00h     00c4h     00c4h    0000h      LOCAL    0         @dummy4 (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00c4h     00c4h    0000h      LOCAL    0         _Interrupt_Extemal (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00c6h     00c6h    0000h      LOCAL    0         _USER_PROGRAM_INITIAL (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00c4h     00c4h    0000h      LOCAL    0         _IOinit (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\INIT.OBJ)
+     00h     00c4h     00c4h    0000h      LOCAL    0         _timerinit (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\INIT.OBJ)
+     00h     00c4h     00c4h    0000h      LOCAL    0         _I2C_Init (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+     00h     00c4h     00c4h    0000h      LOCAL    0         _UI_Init (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\UI.OBJ)
+     00h     00c4h     00c4h    0000h      LOCAL    0         _all_led (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\DISPLAY.OBJ)
+     00h     00c4h     00c5h    0002h      LOCAL    15        _display_num (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\DISPLAY.OBJ)
+     00h     00c4h     00c4h    0001h      LOCAL    2         _builtin_holtek_delay_isr00 (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     00c4h     00c4h    0000h      LOCAL    0         _clear_led (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\DISPLAY.OBJ)
+     00h     00cch     00cch    0000h      LOCAL    0         _USER_PROGRAM (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00cah     00cbh    0002h      LOCAL    3         _Key_Service (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00c4h     00c4h    0000h      LOCAL    0         _clear_mode (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00bfh     00bfh    0000h      LOCAL    0         _Crom2Prom (CROM2PROM)
+     00h     00c4h     00c9h    0006h      LOCAL    6.1667    _builtin_holtek_mulhi3_isr00 (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     00c4h     00c4h    0001h      LOCAL    8         _Error_Code_Service (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00cah     00cah    0001h      LOCAL    4         _Display_Service (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00c4h     00c4h    0000h      LOCAL    0         _I2cTimeOUT (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+     00h     00c6h     00c6h    0000h      LOCAL    0         _Cooker_menu (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00c4h     00c4h    0000h      LOCAL    0         @dummy20 (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00c4h     00c4h    0000h      LOCAL    0         _timer_ISR (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\USER_PROGRAM.OBJ)
+     00h     00bfh     00bfh    0001h      LOCAL    17        _display (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\DISPLAY.OBJ)
+     00h     00bfh     00c3h    0005h      LOCAL    4.6       _builtin_holtek_divmodqi4_isr14 (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     00bfh     00bfh    0000h      LOCAL    0         @dummy32 (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+     00h     00bdh     00beh    0002h      LOCAL    8         _I2c_ISR (e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\I2C.OBJ)
+
+     Public Symbols Information
+     Address            Public by Name
+     00f6h              _ADCUR
+     00f4h              _ADIGBT
+     00f8h              _ADLID
+     00f3h              _ADPAD
+     00f7h              _ADPRESSURE
+     00f5h              _ADVOL
+     00a4h[3]           _ANY_KEY_PRESSF
+     0024h              _BS86D12C_CTOUCH_V501
+     0034h              _BS86D12C_CTOUCH_V501_INITIAL
+     00e5h              _CHECK_KEY_WAKEUP
+     00d9h              _ControlSet_App
+     0890h              _Cooker_menu
+     0b78h              _Crom2Prom
+     0b77h              _Crom2PromNext
+     0083h              _DATA_BUF
+     00d6h              _DiscretePower_Cnt
+     00d5h              _DiscretePower_Flag
+     072ah              _Display_Service
+     00e3h              _Display_cnt
+     0663h              _Error_Code_Service
+     00a4h[0]           _FORCE_CALIBRATEF
+     00ach[2]           _Fg_COMMEND_RD
+     00ach[1]           _Fg_COMMEND_WR
+     00ach[3]           _Fg_CheckSum_Er
+     021fh              _GET_ENV_VALUE
+     021ah              _GET_KEY_AMOUNT
+     021bh              _GET_KEY_BITMAP
+     0218h              _GET_LIB_VER
+     021eh              _GET_RCC_VALUE
+     0221h              _GET_REF_VALUE
+     0080h              _GLOBE_VARIES
+     0a6ch              _I2C_Init
+     0a79h              _I2cTimeOUT
+     0a8ah              _I2c_ISR
+     00e1h              _IH_Status_App
+     0b36h              _IOinit
+     04c0h              _Interrupt_Extemal
+     0093h              _KEY_DATA
+     0091h              _KEY_IO_SEL
+     0180h              _KEY_REF
+     01bch              _KEY_STATUS
+     01b0h              _KEY_THR
+     04f3h              _Key_Service
+     00cah              _Key_Service_2
+     0034h              _LIBRARY_RESET
+     0453h              _LOAD_HXT_REFERENCE
+     0453h              _LOAD_TKS_GLOBE_VARIES
+     00dfh              _PowerStep
+     00dah              _Power_Buffer
+     00d0h              _Power_backup
+     00a4h[2]           _SCAN_CYCLEF
+     0215h              _SET_KEY_THR
+     008bh              _STANDBY_TIME
+     00a4h[5]           _TKS_250MSF
+     00a4h[6]           _TKS_500MSF
+     00a4h[4]           _TKS_63MSF
+     00a4h[1]           _TKS_ACTIVEF
+     00a4h              _TKS_FLAGA
+     008ch              _TKS_TIME_BASE
+     0010h              _UI_Init
+     08e6h              _USER_PROGRAM
+     04cfh              _USER_PROGRAM_INITIAL
+     0b58h              __DELAYY0_isr00
+     0b58h              __DELAYY1_isr00
+     0b57h              __DELAYY2_isr00
+     0b57h              __DELAYY3_isr00
+     0b56h              __DELAYY4_isr00
+     0b56h              __DELAYY5_isr00
+     099eh              _all_led
+     00ach[0]           _bIIC_ERROR
+     00a9h[0]           _b_100ms
+     00a9h[1]           _b_1min
+     00a9h[3]           _b_20ms
+     00a9h[4]           _b_2ms
+     00a9h[2]           _b_500ms
+     00a7h[1]           _b_Key_Update
+     00a7h[0]           _b_error_happen
+     00a8h[5]           _b_fan_1min_off
+     00a8h[6]           _b_flash_led
+     00aah[4]           _b_led_bao_chao
+     00abh[2]           _b_led_bao_tang
+     00abh[3]           _b_led_chao_cai
+     00aah[5]           _b_led_ding_shi
+     00aah[2]           _b_led_gong_lv
+     00abh[1]           _b_led_huo_guo
+     00abh[0]           _b_led_jian_zha
+     00aah[0]           _b_led_switch
+     00aah[3]           _b_led_wen_du
+     00aah[6]           _b_led_wen_huo
+     00aah[1]           _b_led_zan_ting
+     00aah[7]           _b_led_zheng_zhu
+     00a7h[5]           _b_mode_bao_chao
+     00a8h[3]           _b_mode_bao_tang
+     00a8h[4]           _b_mode_chao_cai
+     00a7h[6]           _b_mode_ding_shi
+     00a8h[2]           _b_mode_huo_guo
+     00a8h[1]           _b_mode_jian_zha
+     00a7h[7]           _b_mode_wen_huo
+     00a7h[4]           _b_mode_zan_ting
+     00a8h[0]           _b_mode_zheng_zhu
+     00a7h[3]           _b_no_pan
+     00a7h[2]           _b_pan_restart
+     00a8h[7]           _b_power_on
+     0b64h              _builtin_holtek_mulhi3_isr00
+     00c6h              _builtin_holtek_mulhi3_isr00_2
+     0b87h              _builtin_holtek_udivmodqi4_isr14
+     00c0h              _builtin_holtek_udivmodqi4_isr14_2
+     00ceh              _chao_caiStep
+     0991h              _clear_led
+     04c5h              _clear_mode
+     0018h              _code
+     00e4h              _count100ms
+     00e2h              _count1min
+     00eeh              _count20ms
+     00ebh              _count2ms
+     00cch              _dingshi_Cnt
+     09abh              _display
+     0957h              _display_num
+     00c5h              _display_num_2
+     00e8h              _error_power_off_cnt
+     00e9h              _key_buf
+     00e7h              _key_mode_buff
+     00e5h              _key_val
+     04bbh              _power
+     04b6h              _temperature
+     00d2h              _temperatureStep
+     00e0h              _temperature_Buffer
+     00edh              _temperature_backup
+     090eh              _timer_ISR
+     0b4ch              _timerinit
+     00f9h              _u8_CheckSum
+     00d7h              _u8_Commend
+     00d4h              _u8_I2cError_Cnt
+     00cdh              _u8_Key_Mode
+     00ech              _u8_ModeSet
+     00d8h              _u8_PowerStep_buf
+     00dbh              _xms
+     00b2h              r104
+     00b4h              r114
+     00b7h              r120
+     00b3h              r204
+     00b5h              r214
+     00b8h              r220
+     00fah              r314
+     00fbh              r414
+     00fch              r514
+     00fdh              r614
+     00adh              ra
+     00b6h              ra14
+     00b9h              ra20
+     00aeh              rb
+     00bah              rb20
+     00afh              rc
+     00bbh              rc20
+     00b0h              rd
+     00bch              rd20
+     00b1h              re
+
+     Address            Public by Value
+     0010h              _UI_Init
+     0018h              _code
+     0024h              _BS86D12C_CTOUCH_V501
+     0034h              _BS86D12C_CTOUCH_V501_INITIAL
+     0034h              _LIBRARY_RESET
+     0080h              _GLOBE_VARIES
+     0083h              _DATA_BUF
+     008bh              _STANDBY_TIME
+     008ch              _TKS_TIME_BASE
+     0091h              _KEY_IO_SEL
+     0093h              _KEY_DATA
+     00a4h              _TKS_FLAGA
+     00adh              ra
+     00aeh              rb
+     00afh              rc
+     00b0h              rd
+     00b1h              re
+     00b2h              r104
+     00b3h              r204
+     00b4h              r114
+     00b5h              r214
+     00b6h              ra14
+     00b7h              r120
+     00b8h              r220
+     00b9h              ra20
+     00bah              rb20
+     00bbh              rc20
+     00bch              rd20
+     00c0h              _builtin_holtek_udivmodqi4_isr14_2
+     00c5h              _display_num_2
+     00c6h              _builtin_holtek_mulhi3_isr00_2
+     00cah              _Key_Service_2
+     00cch              _dingshi_Cnt
+     00cdh              _u8_Key_Mode
+     00ceh              _chao_caiStep
+     00d0h              _Power_backup
+     00d2h              _temperatureStep
+     00d4h              _u8_I2cError_Cnt
+     00d5h              _DiscretePower_Flag
+     00d6h              _DiscretePower_Cnt
+     00d7h              _u8_Commend
+     00d8h              _u8_PowerStep_buf
+     00d9h              _ControlSet_App
+     00dah              _Power_Buffer
+     00dbh              _xms
+     00dfh              _PowerStep
+     00e0h              _temperature_Buffer
+     00e1h              _IH_Status_App
+     00e2h              _count1min
+     00e3h              _Display_cnt
+     00e4h              _count100ms
+     00e5h              _key_val
+     00e5h              _CHECK_KEY_WAKEUP
+     00e7h              _key_mode_buff
+     00e8h              _error_power_off_cnt
+     00e9h              _key_buf
+     00ebh              _count2ms
+     00ech              _u8_ModeSet
+     00edh              _temperature_backup
+     00eeh              _count20ms
+     00f3h              _ADPAD
+     00f4h              _ADIGBT
+     00f5h              _ADVOL
+     00f6h              _ADCUR
+     00f7h              _ADPRESSURE
+     00f8h              _ADLID
+     00f9h              _u8_CheckSum
+     00fah              r314
+     00fbh              r414
+     00fch              r514
+     00fdh              r614
+     0180h              _KEY_REF
+     01b0h              _KEY_THR
+     01bch              _KEY_STATUS
+     0215h              _SET_KEY_THR
+     0218h              _GET_LIB_VER
+     021ah              _GET_KEY_AMOUNT
+     021bh              _GET_KEY_BITMAP
+     021eh              _GET_RCC_VALUE
+     021fh              _GET_ENV_VALUE
+     0221h              _GET_REF_VALUE
+     0453h              _LOAD_HXT_REFERENCE
+     0453h              _LOAD_TKS_GLOBE_VARIES
+     04b6h              _temperature
+     04bbh              _power
+     04c0h              _Interrupt_Extemal
+     04c5h              _clear_mode
+     04cfh              _USER_PROGRAM_INITIAL
+     04f3h              _Key_Service
+     00a4h[0]           _FORCE_CALIBRATEF
+     00a4h[1]           _TKS_ACTIVEF
+     00a4h[2]           _SCAN_CYCLEF
+     00a4h[3]           _ANY_KEY_PRESSF
+     00a4h[4]           _TKS_63MSF
+     00a4h[5]           _TKS_250MSF
+     00a4h[6]           _TKS_500MSF
+     00a7h[0]           _b_error_happen
+     00a7h[1]           _b_Key_Update
+     00a7h[2]           _b_pan_restart
+     00a7h[3]           _b_no_pan
+     00a7h[4]           _b_mode_zan_ting
+     00a7h[5]           _b_mode_bao_chao
+     00a7h[6]           _b_mode_ding_shi
+     00a7h[7]           _b_mode_wen_huo
+     00a8h[0]           _b_mode_zheng_zhu
+     00a8h[1]           _b_mode_jian_zha
+     00a8h[2]           _b_mode_huo_guo
+     00a8h[3]           _b_mode_bao_tang
+     00a8h[4]           _b_mode_chao_cai
+     00a8h[5]           _b_fan_1min_off
+     00a8h[6]           _b_flash_led
+     00a8h[7]           _b_power_on
+     00a9h[0]           _b_100ms
+     00a9h[1]           _b_1min
+     00a9h[2]           _b_500ms
+     00a9h[3]           _b_20ms
+     00a9h[4]           _b_2ms
+     00aah[0]           _b_led_switch
+     00aah[1]           _b_led_zan_ting
+     00aah[2]           _b_led_gong_lv
+     00aah[3]           _b_led_wen_du
+     00aah[4]           _b_led_bao_chao
+     00aah[5]           _b_led_ding_shi
+     00aah[6]           _b_led_wen_huo
+     00aah[7]           _b_led_zheng_zhu
+     00abh[0]           _b_led_jian_zha
+     00abh[1]           _b_led_huo_guo
+     00abh[2]           _b_led_bao_tang
+     00abh[3]           _b_led_chao_cai
+     00ach[0]           _bIIC_ERROR
+     00ach[1]           _Fg_COMMEND_WR
+     00ach[2]           _Fg_COMMEND_RD
+     00ach[3]           _Fg_CheckSum_Er
+     0663h              _Error_Code_Service
+     072ah              _Display_Service
+     0890h              _Cooker_menu
+     08e6h              _USER_PROGRAM
+     090eh              _timer_ISR
+     0957h              _display_num
+     0991h              _clear_led
+     099eh              _all_led
+     09abh              _display
+     0a6ch              _I2C_Init
+     0a79h              _I2cTimeOUT
+     0a8ah              _I2c_ISR
+     0b36h              _IOinit
+     0b4ch              _timerinit
+     0b56h              __DELAYY5_isr00
+     0b56h              __DELAYY4_isr00
+     0b57h              __DELAYY3_isr00
+     0b57h              __DELAYY2_isr00
+     0b58h              __DELAYY1_isr00
+     0b58h              __DELAYY0_isr00
+     0b64h              _builtin_holtek_mulhi3_isr00
+     0b77h              _Crom2PromNext
+     0b78h              _Crom2Prom
+     0b87h              _builtin_holtek_udivmodqi4_isr14
+
+
+ROM Usage Statistics
+     Size      Used     Percentage
+     2000h     0b9eh    36%
+
+RAM Usage Statistics
+    Bank      Size      Used     Percentage
+     00h       0080h     007eh    98%
+     01h       0080h     0054h    65%
+     02h       0080h     0060h    75%
+     03h       0080h     0000h    0%
+     Total     0200h     0132h    59%
+
+Use Stack Count
+_Interrupt_Extemal: 0
+_USER_PROGRAM_INITIAL: 1
+_USER_PROGRAM: 2
+_timer_ISR: 2
+_I2c_ISR: 0
+
+Call Tree
+    @dummy4
+        _Interrupt_Extemal (0)
+    _USER_PROGRAM_INITIAL
+        _IOinit (0)
+        _timerinit (0)
+        _I2C_Init (0)
+        _UI_Init (0)
+        _all_led (0)
+        _display_num (0)
+        _builtin_holtek_delay_isr00 (0)
+        _clear_led (0)
+    _USER_PROGRAM
+        _Key_Service (0)
+            _clear_mode (1)
+            _clear_led (1)
+            _Crom2Prom (1)
+            _builtin_holtek_mulhi3_isr00 (1)
+            _display_num (1)
+        _Error_Code_Service (0)
+            _clear_mode (1)
+            _clear_led (1)
+        _Display_Service (0)
+            _clear_led (1)
+            _clear_mode (1)
+            _Crom2Prom (1)
+            _builtin_holtek_mulhi3_isr00 (1)
+            _display_num (1)
+        _I2cTimeOUT (0)
+        _Cooker_menu (0)
+            _display_num (1)
+            _clear_mode (1)
+            _clear_led (1)
+    @dummy20
+        _timer_ISR (0)
+            _display (1)
+                _Crom2Prom (2)
+            _builtin_holtek_divmodqi4_isr14 (1)
+    @dummy32
+        _I2c_ISR (0)
+
+HLINK: Program entry point at section 'PROGRAM_ENTRY' (address 0) of file 'e:\diancilu\ht45f0059資料\新增資料夾\code\bs86d12c_display democode_v302_20201021\OUTPUT\MAIN_PROGRAM_V105.OBJ'
+
+Total 0 error(s), Total 0 Warning(s)
